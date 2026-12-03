@@ -25,7 +25,8 @@
   const files = import.meta.glob<true, string, ArticlePage>(
     "../../routes/events/*/+page.svx",
     {
-      import: "metadata",
+      query: '?metadata',
+      import: 'metadata',
       eager: true,
     },
   );

@@ -15,19 +15,19 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"dependencies": {
-		"@lucide/svelte": "^1.74.0"
+		"@lucide/svelte": "^1.86.0"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/enhanced-img": "^1.0.1",
-		"@sveltejs/kit": "^3.2.1",
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
-		"@types/node": "^26.6.6",
-		"mdsvex": "^0.12.8",
-		"svelte": "^5.57.3",
-		"svelte-check": "^4.7.8",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.2",
+		"@types/node": "^26.6.11",
+		"mdsvex": "^1.2.0",
+		"svelte": "^5.60.0",
+		"svelte-check": "^4.7.9",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.8"
+		"vite": "^8.4.1"
 	},
 	"devEngines": {
 		"runtime": {
@@ -36,7 +36,7 @@
 		},
 		"packageManager": {
 			"name": "pnpm",
-			"version": "^12.21.0",
+			"version": "^12.26.0",
 			"onFail": "download"
 		}
 	}

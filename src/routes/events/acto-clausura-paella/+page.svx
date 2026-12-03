@@ -7,7 +7,7 @@ location: 'Cafetería ETSII'
 date: '2026-03-13'
 start: '14:30'
 end: '16:30'
-layout: article
+template: article
 ---
 
 <enhanced:img

@@ -8,7 +8,7 @@ location: 'Salón de Actos'
 date: '2026-03-10'
 start: '10:45'
 end: '12:30'
-layout: article
+template: article
 ---
 
 <enhanced:img

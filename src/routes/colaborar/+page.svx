@@ -1,7 +1,7 @@
 ---
 title: Colaborar
 description: Información para ponentes, conductores de talleres y patrocinadores para colaborar en la Hackers Week
-layout: main
+template: main
 ---
 
 <script lang="ts">

@@ -6,7 +6,7 @@ location: 'Salas de reunión A y B'
 date: '2026-03-12'
 start: '16:00'
 end: '20:30'
-layout: article
+template: article
 ---
 
 El día **jueves 12 y viernes 13 de marzo de 16:00 a 20:30** se celebrarán en la cuarta planta del edificio biblioteca,

@@ -4,7 +4,7 @@ type: 'torneo'
 date: '2026-03-07'
 start: '10:00'
 end: '16:00'
-layout: article
+template: article
 ---
 
 ¡Ya están abiertas las inscripciones para el torneo de League of Legends de la Hackers Week 12!
