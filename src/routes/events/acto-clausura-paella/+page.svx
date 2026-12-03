@@ -14,7 +14,7 @@ template: article
   src="#lib/assets/carteles/Paellada.png?w=800,400"
   width="400"
   sizes="400px"
-  alt="{title}"
+  alt="{metadata.title}"
 />
 
 **El 13 de marzo a las 14:30** tendrá lugar una paellada en la Escuela Técnica Superior de Ingeniería Informática.

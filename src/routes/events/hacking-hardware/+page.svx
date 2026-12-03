@@ -14,7 +14,7 @@ template: article
   src="#lib/assets/carteles/IntroduccionHackingHardware.png?w=800,400"
   width="400"
   sizes="400px"
-  alt="{title}"
+  alt="{metadata.title}"
 />
 
 En esta conferencia comentaremos las técnicas más útiles de hacking de dispositivos hardware,

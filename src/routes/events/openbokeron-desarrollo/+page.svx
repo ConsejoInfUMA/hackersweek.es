@@ -15,7 +15,7 @@ template: article
   src="#lib/assets/carteles/OpenBokeronCICD.png?w=800,400"
   width="400"
   sizes="400px"
-  alt="{title}"
+  alt="{metadata.title}"
 />
 
 En este taller aprenderán cómo funciona la Integración y Despliegue Continuos en un entorno real.
